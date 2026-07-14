@@ -1,0 +1,16 @@
+{
+  "name": "maizzle-newsletter",
+  "version": "0.1.0",
+  "description": "Generate Campaign Monitor email HTML from an RSS feed using Maizzle.",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node scripts/build-newsletter.js",
+    "preview": "npx maizzle serve --config ./maizzle.config.js"
+  },
+  "dependencies": {
+    "rss-parser": "^3.14.0"
+  },
+  "devDependencies": {
+    "maizzle": "^4.1.2"
+  }
+}
